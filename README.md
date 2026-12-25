@@ -30,5 +30,8 @@ Spaces and punctuation are significant in palindrome checks. Input is limited to
 - JANA R — 7376261EC217
 
 ## Output
+## Output
 
-The screenshots folder contains rendered examples from an earlier build. Replace them with terminal screenshots of the final program before submission.
+![Program Menu](screenshots/menu.png)
+![String Operations Output](screenshots/output.png)
+
