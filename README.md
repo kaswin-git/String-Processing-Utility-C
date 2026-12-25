@@ -30,8 +30,5 @@ Spaces and punctuation are significant in palindrome checks. Input is limited to
 - JANA R — 7376261EC217
 
 ## Output
-## Output
-
-![Program Menu](screenshots/menu.png)
-![String Operations Output](screenshots/output.png)
+Terminal screenshots demonstrating string reversal, palindrome checking, vowel counting, and input validation are available in the `screenshots/` directory.
 
